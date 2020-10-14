@@ -4,7 +4,7 @@
 
 [El vacío](https://leagueoflegends.fandom.com/es/wiki/El_Vac%C3%ADo) es un lugar entre dimensiones y mundos.
 
-<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/voidpng.png" width="100" height="100" />
+[<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/voidpng.png" width="100" height="100" />](https://leagueoflegends.fandom.com/es/wiki/El_Vac%C3%ADo)
 
 ## Historia
 
@@ -16,6 +16,6 @@ Para algunos es el exterior, para otros es lo desconocido. Sin embargo, para la 
 
 | [Kassadin](Kassadin)       | Kha'zix           | Cho'gath  |
 | :-------------: |:-------------:| :-----:|
-| <img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/kassadin.png" width="120" height="200" />        | <img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/khazix.png" width="150" height="200" />           | <img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/chogath.png" width="150" height="200" />  |
+| [<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/kassadin.png" width="120" height="200" />](Kassadin)        | <img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/khazix.png" width="150" height="200" />           | <img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/chogath.png" width="150" height="200" />  |
 
 
