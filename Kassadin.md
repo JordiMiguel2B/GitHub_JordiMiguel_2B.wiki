@@ -33,4 +33,4 @@ Kassadin comenzó su vida como un humilde desplazado, atravesando las inhóspita
 
 ![Kassadin](https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/skins.jpg)
 
-# [Volver al Inicio](Home)
+# [<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/voidpng.png" width="100" height="100" />](Home)
