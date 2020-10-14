@@ -10,7 +10,7 @@
 
 Para algunos es el exterior, para otros es lo desconocido. Sin embargo, para la mayoría es el Vacío. Es un lugar donde no existe el tiempo, un lugar eterno habitado por diversas entidades, aparentemente inteligentes que, por razones ajenas a la compresión humana, tienen el deseo de ganar la entrada a los mundos fuera de su reino y corromperlos. Estas criaturas se llaman "Entes del Vacío". De acuerdo con Vel'Koz, el Vacío es un lugar muy oscuro, tanto él como Cho'Gath dijeron que la luz del día en Runaterra es demasiado fuerte para ellos.
 
-<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/vacio.jpg" width="1100" height="600" />
+<img src="https://github.com/JordiMiguel2B/GitHub_JordiMiguel_2B/blob/master/wikisource/Imagenes/vacio.jpg" width="1000" height="600" />
 
 ## Campeones
 
